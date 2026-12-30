@@ -1,8 +1,8 @@
 {
   "name": "paradedb",
   "displayName": "ParadeDB",
-  "version": "0.1.1",
-  "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Give Cursor access to ParadeDB documentation, tutorials, and examples through the ParadeDB MCP server.",
+  "version": "0.1.2",
+  "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Search the docs and manage ParadeDB Cloud clusters and backups through the ParadeDB MCP server.",
   "author": {
     "name": "ParadeDB"
   },

@@ -26,4 +26,4 @@
 
 # ParadeDB Cursor plugin
 
-The ParadeDB Cursor plugin lets your agent search and read ParadeDB documentation, tutorials, and examples through the ParadeDB MCP server.
+The ParadeDB Cursor plugin connects your agent to the [ParadeDB MCP server](https://www.paradedb.com/docs/start/ai-agents). Search documentation, tutorials, and examples without signing in. Sign in with OAuth to list ParadeDB Cloud clusters, inspect indexes, and manage backups.
