@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "ParadeDB Cursor plugin",
-    "version": "0.1.1"
+    "version": "0.1.2"
   },
   "plugins": [
     {
       "name": "paradedb",
       "source": ".",
-      "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Give Cursor access to ParadeDB documentation, tutorials, and examples through the ParadeDB MCP server."
+      "description": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Search the docs and manage ParadeDB Cloud resources through the ParadeDB MCP server."
     }
   ]
 }
